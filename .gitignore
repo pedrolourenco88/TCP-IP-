@@ -1,0 +1,19 @@
+# Configurações locais do Qt Creator
+*.pro.user*
+.qtcreator/
+
+# Diretórios de compilação e binários
+build/
+build-*
+debug/
+release/
+*.exe
+*.o
+*.obj
+
+# Arquivos gerados pelo qmake, MOC, UIC e RCC
+.qmake.stash
+Makefile*
+moc_*
+ui_*
+qrc_*
